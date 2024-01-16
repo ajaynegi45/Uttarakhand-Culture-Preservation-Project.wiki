@@ -1,0 +1,1 @@
+**We appreciate your interest in preserving Uttarakhandi culture. Together, we can ensure that this invaluable heritage is passed down to future generations.**
